@@ -10,17 +10,26 @@
 }
 
 body{
-    margin-left: 0%;
-    margin-right: 0%;
-    margin-top: 0%;
+    margin: 0;
+    padding: 0;
     font-family: "amaticsc";
 }
 
-.hero-image{
+.hero{
     position: relative;
-    top: 0;
     width: 100%;
+    height: 100vh;
+    overflow: hidden;
 }
+
+.hero-image{
+    width: 120%;
+    height: 100vh;
+    object-fit: cover;
+    object-position: center 30%;
+    margin-left: -10%;
+}
+
 .navbar{
     display: flex;
     align-items: center;
@@ -41,8 +50,10 @@ body{
     list-style: none;
     justify-content: space-between;
     width: 25%;
-    position: absolute; 
+    margin: 0;
+    padding: 0 20px;
 }
+
 .nav-items{
     color: white;
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
@@ -51,24 +62,46 @@ body{
 
 .sur-image{
     position: absolute;
-    left: 35%;
-    top: 10%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
     color: white;
     text-align: center;
-    flex-direction: column;
-    align-items: center;
-    align-content: center;
-    display: flex;
-    flex-direction: column;
+    z-index: 10;
 }
 
-.titre{
-    width: 200px;
+.titre h1{
+    margin: 5px 0;
+    font-size: 4rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 
 .sous-titre{
-   background-color: black;
-   width: 100px;
-   height: 40px;
-   font-size: smaller;
+    background-color: black;
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.sous-titre p{
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.open{
+    position: fixed;
+    color: white;
+    background-color: black;
+    left: 10px;
+    bottom: 20px;
+    padding: 8px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+.open p{
+    margin: 0;
+    font-size: 0.9rem;
 }
