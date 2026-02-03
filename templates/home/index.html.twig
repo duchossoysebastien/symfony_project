@@ -1,0 +1,40 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello HomeController!{% endblock %}
+
+{% block body %}
+<div class="hero">
+
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li class="">
+                <a class="nav-items" href="{{path('app_home')}}">Home</a>
+            </li>
+            <li class="">
+                <a class="nav-items" href="{{path('menu')}}">Menu</a>
+            </li>
+            <li class="">
+                <a class="nav-items" href="">About</a>
+            </li>
+            <li class="">
+                <a class="nav-items" href="{{path('contact')}}">Contact</a>
+            </li>
+        </ul>
+    </nav>
+    <img class="hero-image" src="{{asset('images/pizza.jpg')}}" alt="">
+
+    <div class="sur-image">
+        <div class="titre">
+            <h1>THIN</h1>
+            <h1>CRUST PIZZA</h1>
+        </div>
+        <div class="sous-titre">
+            <p>LET ME SEE THE MENU</p>
+        </div>
+    </div>
+
+    <div class="open">
+        <p>OPEN FROM 10AM TO 12AM</p>
+    </div>
+</div>
+{% endblock %}
